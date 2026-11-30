@@ -1,0 +1,6 @@
+{
+  "name": "Garda Baja",
+  "description": "Game perang tank taktis 3D di medan gurun dengan pertempuran gelombang musuh, efek ledakan realistis, dan persenjataan berat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
